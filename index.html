@@ -15,7 +15,7 @@
 <script>
 (async()=>{
  try{
-  const total=9;
+  const total=4;
   const parts=await Promise.all(Array.from({length:total},async(_,i)=>{
    const name='site-part-'+String(i+1).padStart(2,'0')+'.b64';
    const response=await fetch(name,{cache:'no-store'});
